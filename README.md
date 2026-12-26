@@ -26,4 +26,4 @@ Go, Java, Python, SQL · PostgreSQL, MS SQL, Oracle · Docker, Kubernetes, Flux,
 
 ## Contact
 
-[Telegram](https://t.me/islamospanov) · [1sky.dev](https://1sky.dev) (in Russian)
+[Telegram](https://t.me/islamospanov) · [1sky.dev](https://1sky.dev/en/)
