@@ -22,7 +22,7 @@ Open to remote work.
 - A buyer answers the seller's questions, sees the price and sends a ready order to WhatsApp
 - Go, PostgreSQL, and an AI assistant that helps sellers set up products
 
-**Homelab** · the server behind both projects
+**Homelab** · the server behind aikz and zakaz
 - Single-node Kubernetes (k3s) on a mini PC, managed with GitOps through Flux
 - A push to `main` runs the tests, builds an image and rolls it out; public traffic comes through Cloudflare Tunnel with no open web ports
 
